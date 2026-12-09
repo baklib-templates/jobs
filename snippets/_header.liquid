@@ -8,11 +8,11 @@
 
 <header class="sticky top-0 z-40 bg-base-100/90 backdrop-blur border-b border-base-300">
   <div class="mx-auto max-w-6xl px-4 sm:px-6">
-    <div class="flex items-center justify-between h-16 md:h-20">
-      <div class="shrink-0 mr-4 flex items-center gap-3">
+    <div class="flex items-center justify-between gap-2 h-16 md:h-20">
+      <div class="min-w-0 flex-1 md:flex-none mr-2 flex items-center gap-3">
         <a
           href="{{ site.index_path }}"
-          class="flex min-w-0 flex-1 items-center gap-2 md:flex-none  md:gap-3"
+          class="flex min-w-0 flex-1 items-center gap-2 md:flex-none md:gap-3"
           aria-label="{{ site.name }}"
         >
           {% if site.settings.logo_url %}
@@ -31,12 +31,12 @@
                 class="h-full w-full object-cover"
               />
             </span>
-            <span class="min-w-0 text-base font-semibold tracking-tight text-base-content md:text-lg">{{ site.name }}</span>
+            <span class="min-w-0 truncate text-base font-semibold tracking-tight text-base-content md:text-lg">{{ site.name }}</span>
           {% endif %}
         </a>
       </div>
 
-      <nav class="flex grow items-center justify-end gap-2">
+      <nav class="flex shrink-0 items-center justify-end gap-2">
         <a href="{{ site.search_path }}" class="btn btn-ghost btn-sm" data-turbo-frame="main-content-frame" data-turbo-action="advance">{{ 'generic.search' | t }}</a>
         <div class="hidden sm:flex items-center gap-1 [&>a]:inline-flex [&>a]:items-center [&>a]:rounded-btn [&>a]:px-3 [&>a]:py-2 [&>a]:text-sm [&>a]:font-medium [&>a]:text-base-content/80 [&>a]:transition-colors [&>a]:hover:text-base-content [&>a]:focus-visible:outline-none [&>a]:focus-visible:ring-2 [&>a]:focus-visible:ring-primary/40">
           {{ header_html | raw }}

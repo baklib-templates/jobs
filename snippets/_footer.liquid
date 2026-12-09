@@ -6,7 +6,7 @@
         <div class="font-medium">© {{ 'now' | date: '%Y' }} {{ site.settings.brand_name | default: site.name }} | {{ 'generic.copyright' | t }}</div>
       </div>
       <div class="flex items-center gap-4">
-        {% assign default_footer_html = '<a class="hover:text-base-content" href="javascript:void(0)">Terms</a><a class="hover:text-base-content" href="javascript:void(0)">Privacy</a><a class="hover:text-base-content" href="javascript:void(0)">Guidelines</a><a class="hover:text-base-content" href="javascript:void(0)">Why Choose Us?</a>' %}
+        {% assign default_footer_html = '<a class="hover:text-base-content" href="/">职位大厅</a><a class="hover:text-base-content" href="/s/about">关于我们</a><a class="hover:text-base-content" href="/s/brand">雇主品牌</a><a class="hover:text-base-content" href="/s/apply">简历投递</a>' %}
         {% assign footer_html = site.settings.footer_html | default: default_footer_html %}
         {{ footer_html | raw }}
       </div>

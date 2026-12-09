@@ -43,7 +43,7 @@
     </div>
 
     <div class="mt-4 sm:mt-0 sm:text-right sm:shrink-0">
-      <div class="whitespace-nowrap text-xs text-base-content/60">{{ posted_at | date: "%b %d, %Y" }}</div>
+      <div class="whitespace-nowrap text-xs text-base-content/60">{{ posted_at | date: "%Y-%m-%d" }}</div>
       <div class="mt-3">
         <a class="text-sm font-semibold text-primary hover:underline" href="/s/apply" data-turbo-frame="main-content-frame" data-turbo-action="advance">
           {{ 'snippets.job_card.apply_now' | t }}

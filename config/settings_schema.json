@@ -4,7 +4,7 @@
     "theme_name": "jobs",
     "theme_label": "t:schema.theme_label",
     "theme_description": "t:schema.theme_description",
-    "theme_version": "0.0.1",
+    "theme_version": "0.0.2",
     "theme_syntax_version": "v2",
     "theme_scope": "cms",
     "theme_author": "Baklib",
@@ -73,7 +73,7 @@
         "label": "t:schema.job_post_settings.settings.location_options.label",
         "info": "t:schema.job_post_settings.settings.location_options.info",
         "rows": 6,
-        "default": "Remote\nShanghai\nLondon\nShenzhen"
+        "default": "上海\n深圳\n北京\n成都\n远程办公"
       },
       {
         "id": "salary_options",
@@ -81,7 +81,7 @@
         "label": "t:schema.job_post_settings.settings.salary_options.label",
         "info": "t:schema.job_post_settings.settings.salary_options.info",
         "rows": 6,
-        "default": "Negotiable\n$60K - $90K\n$75K - $100K\n$100K - $170K"
+        "default": "面议\n25K - 40K · 15薪\n40K - 65K · 16薪\n65K - 95K · 16薪"
       },
       {
         "id": "employment_type_options",
@@ -89,7 +89,7 @@
         "label": "t:schema.job_post_settings.settings.employment_type_options.label",
         "info": "t:schema.job_post_settings.settings.employment_type_options.info",
         "rows": 6,
-        "default": "Full-time\nPart-time\nInternship\nContract"
+        "default": "全职\n实习\n技术顾问"
       }
     ]
   },
@@ -122,7 +122,7 @@
         "id": "apply_contact_phone",
         "type": "text",
         "label": "t:schema.apply_contact_settings.settings.apply_contact_phone.label",
-        "default": "+1-555-492-3847"
+        "default": "400-800-9600"
       },
       {
         "id": "apply_contact_office_label",
@@ -134,13 +134,13 @@
         "id": "apply_contact_office_line1",
         "type": "text",
         "label": "t:schema.apply_contact_settings.settings.apply_contact_office_line1.label",
-        "default": "200 Tech Boulevard"
+        "default": "上海市浦东新区张江高科技园区云脉大厦 18F"
       },
       {
         "id": "apply_contact_office_line2",
         "type": "text",
         "label": "t:schema.apply_contact_settings.settings.apply_contact_office_line2.label",
-        "default": "San Francisco, CA 94105"
+        "default": "深圳市南山区粤海街道科技生态园 10 栋"
       },
       {
         "id": "apply_contact_hours_label",
@@ -152,35 +152,13 @@
         "id": "apply_contact_hours_line1",
         "type": "text",
         "label": "t:schema.apply_contact_settings.settings.apply_contact_hours_line1.label",
-        "default": "Mon - Fri: 9:00 AM - 6:00 PM PST"
+        "default": "周一至周五：09:30 - 18:30"
       },
       {
         "id": "apply_contact_hours_line2",
         "type": "text",
         "label": "t:schema.apply_contact_settings.settings.apply_contact_hours_line2.label",
-        "default": "Sat - Sun: Closed"
-      },
-      {
-        "id": "head_html",
-        "type": "html",
-        "label": "t:schema.apply_contact_settings.settings.head_html.label",
-        "rows": 8,
-        "info": "t:schema.apply_contact_settings.settings.head_html.info"
-      },
-      {
-        "id": "header_html",
-        "type": "html",
-        "label": "t:schema.apply_contact_settings.settings.header_html.label",
-        "rows": 8,
-        "info": "t:schema.apply_contact_settings.settings.header_html.info",
-        "default": "preset:header_html"
-      },
-      {
-        "id": "footer_html",
-        "type": "html",
-        "label": "t:schema.apply_contact_settings.settings.footer_html.label",
-        "rows": 8,
-        "default": "preset:footer_html"
+        "default": "简历初筛反馈周期：3 个工作日内"
       }
     ]
   },
@@ -200,14 +178,14 @@
         "label": "t:schema.head_foot_settings.settings.header_html.label",
         "rows": 8,
         "info": "t:schema.head_foot_settings.settings.header_html.info",
-        "default": "preset:header_html"
+        "default": "preset:header_html.html"
       },
       {
         "id": "footer_html",
         "type": "html",
         "label": "t:schema.head_foot_settings.settings.footer_html.label",
         "rows": 8,
-        "default": "preset:footer_html"
+        "default": "preset:footer_html.html"
       }
     ]
   },

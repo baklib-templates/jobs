@@ -63,7 +63,8 @@
       <aside class="lg:col-span-5 xl:col-span-4">
         <div class="sticky top-24 space-y-6">
           <div class="rounded-2xl border border-base-300 bg-base-100 p-6">
-            <a class="btn btn-primary w-full" href="{{ statics['apply'] }}?job_title={{ job_title }}&location={{ location }}&employment_type={{ employment_type }}&workplace_mode={{ workplace_mode }}&skill_tags={{ skill_tags_raw }}" data-turbo-frame="main-content-frame" data-turbo-action="advance">
+            {%- assign skill_tags_clean = skill_tags_raw | newline_to_br | strip_html | strip -%}
+            <a class="btn btn-primary w-full" href="{{ statics['apply'] }}?job_title={{ job_title | url_encode }}&location={{ location | url_encode }}&employment_type={{ employment_type | url_encode }}&workplace_mode={{ workplace_mode | url_encode }}&skill_tags={{ skill_tags_clean | url_encode }}" data-turbo-frame="main-content-frame" data-turbo-action="advance">
               {{ apply_label }}
             </a>
             <dl class="mt-6 space-y-3 text-sm">
@@ -139,7 +140,7 @@
                   </div>
                 </div>
                 <div class="text-right">
-                  <div class="text-xs text-base-content/60">{{ sibling_posted_at | date: "%b %d, %Y" }}</div>
+                  <div class="text-xs text-base-content/60">{{ sibling_posted_at | date: "%Y-%m-%d" }}</div>
                   <a class="btn btn-sm btn-outline mt-2" href="{{ job.path }}" data-turbo-frame="main-content-frame" data-turbo-action="advance">{{ 'templates.page.view_role' | t }}</a>
                 </div>
               </div>
